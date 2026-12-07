@@ -1,0 +1,504 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ملورا جواهرات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="extra.css">
+<link rel="stylesheet" href="fx.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9l3-7Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9l4-6Z"/><path d="M2 9h20M10 3 8 9l4 12 4-12-2-6"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+  </defs>
+</svg>
+
+<div class="site-shell">
+  <div class="announcement">ارسال رایگان برای سفارش‌های بالای ۲۰ میلیون تومان · گارانتی اصالت و ضمانت بازگشت ۷ روزه</div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-name">Melora</span>
+        <span class="brand-tag">جواهرات و طلای ظریف</span>
+      </a>
+      <nav class="nav" aria-label="منوی اصلی">
+        <a href="#top">خانه</a>
+        <a href="#collections">مجموعه‌ها</a>
+        <a href="#products">پرفروش‌ها</a>
+        <a href="#craft">هنر ساخت</a>
+        <a href="#why">چرا ملورا</a>
+        <a href="#appointment">مشاوره</a>
+        <a href="#journal">مجله</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="جستجو"><svg class="ic"><use href="#i-search"/></svg></button>
+        <button class="icon-btn icon-control" id="bagBtn" aria-label="سبد خرید"><svg class="ic"><use href="#i-bag"/></svg><span class="bag-count" id="bagCount">۰</span></button>
+        <a href="#appointment" class="btn btn-sm luxury-button header-consult">رزرو مشاوره</a>
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="منو"><svg class="ic"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="scroll-hero" id="scrollHero" aria-label="معرفی ملورا">
+      <div class="sh-stage">
+        <div class="sh-scene" id="shScene">
+          <canvas id="shCanvas" aria-hidden="true"></canvas>
+          <div class="sh-glow"></div>
+        </div>
+        <div class="sh-shade"></div>
+        <div class="sh-copy" id="shCopy">
+          <div class="eyebrow">مجموعه جدید ۱۴۰۵</div>
+          <h1>درخششی که روایت شماست</h1>
+          <p>جواهرات دست‌ساز طلای ۱۸ عیار و الماس‌های گواهی‌دار، طراحی‌شده برای لحظه‌هایی که ماندگار می‌مانند.</p>
+          <div class="button-row">
+            <a href="#products" class="btn luxury-button">مشاهده مجموعه</a>
+            <a href="#appointment" class="btn delicate-button">مشاوره رایگان</a>
+          </div>
+        </div>
+        <div class="sh-mid" id="shMid" aria-hidden="true"><span class="m1">هر نگین، با دقت انتخاب می‌شود</span><span class="m2">طلای ۱۸ عیار · الماس گواهی‌دار</span></div>
+        <div class="sh-hint" id="shHint"><span>اسکرول کنید</span><i></i></div>
+        <div class="sh-bar"><b id="shBar"></b></div>
+        <div class="sh-loading" id="shLoading">در حال بارگذاری…</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="benefit"><svg class="ic"><use href="#i-truck"/></svg><span>ارسال رایگان و بیمه‌شده</span></div>
+      <div class="benefit"><svg class="ic"><use href="#i-shield"/></svg><span>گارانتی اصالت</span></div>
+      <div class="benefit"><svg class="ic"><use href="#i-refresh"/></svg><span>بازگشت تا ۷ روز</span></div>
+      <div class="benefit"><svg class="ic"><use href="#i-gem"/></svg><span>الماس گواهی‌دار</span></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="mq-row" data-dir="-1" data-txt="Melora<b>✦</b>Fine Jewellery<b>✦</b>18K Gold<b>✦</b>Certified Diamonds<b>✦</b>"></div>
+      <div class="mq-row alt" data-dir="1" data-txt="ملورا<b>✦</b>درخششی که روایت شماست<b>✦</b>طلای ۱۸ عیار<b>✦</b>الماس گواهی‌دار<b>✦</b>"></div>
+    </div>
+
+    <section class="section" id="collections">
+      <div class="center-heading">
+        <div class="eyebrow">دسته‌بندی</div>
+        <h2>مجموعه‌های ملورا</h2>
+        <p>از حلقه‌های نامزدی تا گوشواره‌های روزمره؛ هر قطعه با دقت انتخاب شده است.</p>
+      </div>
+      <div class="collection-grid">
+        <button class="category" data-cat="ring"><span class="category-image"><img src="melora-jewel-4.jpg" alt="انگشتر" loading="lazy"></span><span>انگشتر و حلقه</span></button>
+        <button class="category" data-cat="necklace"><span class="category-image"><img src="melora-jewel-1.jpg" alt="گردنبند" loading="lazy"></span><span>گردنبند</span></button>
+        <button class="category" data-cat="earring"><span class="category-image"><img src="melora-jewel-2.jpg" alt="گوشواره" loading="lazy"></span><span>گوشواره</span></button>
+        <button class="category" data-cat="bracelet"><span class="category-image"><img src="melora-jewel-3.jpg" alt="دستبند" loading="lazy"></span><span>دستبند</span></button>
+      </div>
+    </section>
+
+    <section class="photo-banner">
+      <img src="melora-story-wide.jpg" alt="">
+      <div class="banner-content">
+        <div class="eyebrow">داستان ملورا</div>
+        <h2>زیبایی در جزئیات است</h2>
+        <p>هر جواهر ملورا با الهام از ظرافت و اصالت ساخته می‌شود تا بخشی از داستان شما شود.</p>
+        <a href="#collections" class="btn btn-sm luxury-button" style="margin-top:16px">کشف دنیای ملورا</a>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">منتخب</div>
+          <h2 id="productsTitle">پرفروش‌ترین‌ها</h2>
+        </div>
+        <button class="btn btn-sm delicate-button" id="showAll">مشاهده همه</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="artisan-banner">
+      <img src="melora-artisan.jpg" alt="استادکار در حال ساخت جواهر">
+      <div class="artisan-copy">
+        <div class="eyebrow">دست‌ساز</div>
+        <h2>ساخته‌شده با دستان استاد</h2>
+        <p>هر قطعه از ابتدا تا انتها توسط استادکاران ما طراحی، قالب‌گیری و نگین‌نشانی می‌شود.</p>
+        <a href="#craft" class="btn btn-sm luxury-button">آشنایی با فرایند ساخت</a>
+      </div>
+    </section>
+
+    <section class="gem" id="gem" aria-label="آناتومی الماس">
+      <div class="gem-stage">
+        <div class="gem-night" aria-hidden="true">
+          <div class="gem-beam"></div>
+          <svg class="gem-rosette" id="gemRosette" viewBox="-500 -500 1000 1000"></svg>
+          <div class="gem-dust"></div>
+        </div>
+        <div class="gem-bg"></div>
+        <div class="gem-visual">
+          <div class="gem-scene" id="gemScene">
+            <div class="gem-ring" id="gemRing">
+              <figure class="gp" style="--i:0"><img src="gem-diamond.webp" alt="الماس"></figure>
+              <figure class="gp" style="--i:1"><img src="gem-ring.webp" alt="انگشتر الماس"></figure>
+              <figure class="gp" style="--i:2"><img src="gem-necklace.webp" alt="گردنبند الماس"></figure>
+              <figure class="gp" style="--i:3"><img src="gem-earring.webp" alt="گوشواره الماس"></figure>
+            </div>
+            <div class="orb o1" id="orb1"></div><div class="orb o2" id="orb2"></div><div class="orb o3" id="orb3"></div>
+            <div class="gem-floor"></div>
+          </div>
+          <div class="sparkles" id="sparkles"></div>
+        </div>
+        <div class="gem-copy">
+          <div class="eyebrow">از الماس تا جواهر</div>
+          <h2>هر درخشش از یک الماس آغاز می‌شود</h2>
+          <div class="gem-panels">
+            <div class="gem-panel on"><small>۰۱ · الماس</small><strong>Diamond</strong><p>هر جواهر ملورا از یک الماس گواهی‌دار آغاز می‌شود؛ بی‌رنگ، شفاف و تراش‌خورده با دقت.</p></div>
+            <div class="gem-panel"><small>۰۲ · انگشتر</small><strong>Ring</strong><p>سولیتر کلاسیک؛ الماس بر حلقه‌ای از طلای ۱۸ عیار، ساخته‌شده برای همیشه.</p></div>
+            <div class="gem-panel"><small>۰۳ · گردنبند</small><strong>Necklace</strong><p>تک‌نگینی ظریف که روی پوست می‌درخشد؛ سبک، آراسته و ماندگار.</p></div>
+            <div class="gem-panel"><small>۰۴ · گوشواره</small><strong>Earrings</strong><p>آویزهای قطره‌ای که با هر حرکت، نور را به رقص درمی‌آورند.</p></div>
+          </div>
+          <div class="gem-dots"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="gem-tag">برای دیدن جواهر بعدی اسکرول کنید</div>
+      </div>
+    </section>
+
+    <section class="art-section" id="craft">
+      <div class="art-gallery">
+        <img src="craft-diamond.jpg" alt="الماس‌های تراش‌خورده" loading="lazy">
+        <img src="craft-design.jpg" alt="طراحی اولیه جواهر" loading="lazy">
+        <img src="craft-ring-setting.jpg" alt="نگین‌نشانی" loading="lazy">
+      </div>
+      <div class="art-copy">
+        <div class="eyebrow">هنر ساخت</div>
+        <h2>از یک طرح تا یک شاهکار</h2>
+        <p>طراحی اختصاصی را با ما تجربه کنید؛ از اسکچ اولیه تا انتخاب الماس و نگین‌نشانی نهایی.</p>
+        <ul>
+          <li>طراحی اختصاصی با مشاوره حضوری <svg class="ic"><use href="#i-check"/></svg></li>
+          <li>انتخاب الماس با گواهی بین‌المللی <svg class="ic"><use href="#i-check"/></svg></li>
+          <li>نگین‌نشانی و ساخت توسط استادکار <svg class="ic"><use href="#i-check"/></svg></li>
+          <li>گارانتی مادام‌العمر و خدمات پس از فروش <svg class="ic"><use href="#i-check"/></svg></li>
+        </ul>
+        <a href="#appointment" class="btn luxury-button">شروع طراحی اختصاصی</a>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="why-copy">
+        <h2>چرا جواهرات ملورا؟</h2>
+        <p>تعهد ما به کیفیت، شفافیت و رضایت شماست.</p>
+        <div class="benefits">
+          <div class="benefit"><svg class="ic"><use href="#i-award"/></svg><span>طلای ۱۸ عیار اصل</span></div>
+          <div class="benefit"><svg class="ic"><use href="#i-gem"/></svg><span>الماس دارای گواهی</span></div>
+          <div class="benefit"><svg class="ic"><use href="#i-shield"/></svg><span>گارانتی مادام‌العمر</span></div>
+          <div class="benefit"><svg class="ic"><use href="#i-truck"/></svg><span>ارسال بیمه‌شده</span></div>
+        </div>
+      </div>
+      <img src="craft-ring-setting.jpg" alt="نگین‌نشانی انگشتر" loading="lazy">
+    </section>
+
+    <section class="stats">
+      <div class="stats-grid">
+        <div class="stat"><b data-count="25" data-suf="+">۰</b><span>سال تجربه در ساخت جواهر</span></div>
+        <div class="stat"><b data-count="12000" data-suf="+">۰</b><span>مشتری راضی</span></div>
+        <div class="stat"><b data-count="100" data-suf="٪">۰</b><span>الماس دارای گواهی</span></div>
+        <div class="stat"><b data-count="7" data-suf=" روز">۰</b><span>ضمانت بازگشت</span></div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div>
+        <div class="eyebrow">نظرات مشتریان</div>
+        <h2>آنچه مشتریان می‌گویند</h2>
+        <p>اعتماد شما، مهم‌ترین دستاورد ماست.</p>
+      </div>
+      <div class="testimonial">
+        <div class="stars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+        <blockquote>حلقه نامزدی‌ام را اینجا سفارش دادم. کیفیت ساخت و مشاوره عالی بود و دقیقاً همان چیزی شد که در ذهنم بود.</blockquote>
+        <cite>سارا م. — تهران</cite>
+      </div>
+      <div class="testimonial">
+        <div class="stars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+        <blockquote>بسته‌بندی بی‌نقص و ارسال سریع. گردنبند زمرد از عکس هم زیباتر بود.</blockquote>
+        <cite>نیلوفر ک. — اصفهان</cite>
+      </div>
+    </section>
+
+    <section class="appointment" id="appointment">
+      <img src="melora-boutique.jpg" alt="بوتیک ملورا">
+      <div class="appointment-copy">
+        <div class="atelier-eyebrow">آتلیه ملورا</div>
+        <h2>وقت مشاوره حضوری<br>رزرو کنید</h2>
+        <p>با کارشناسان ما درباره طراحی، انتخاب الماس و بودجه خود صحبت کنید.</p>
+        <a href="#appointmentForm" class="btn luxury-button">همین حالا رزرو کنید</a>
+      </div>
+      <form class="appointment-form" id="appointmentForm">
+        <h3>فرم رزرو وقت</h3>
+        <select required aria-label="نوع مشاوره">
+          <option value="">نوع مشاوره</option>
+          <option>حلقه نامزدی</option>
+          <option>طراحی اختصاصی</option>
+          <option>هدیه و مناسبت‌ها</option>
+        </select>
+        <select required aria-label="زمان">
+          <option value="">زمان حضور</option>
+          <option>شنبه – صبح</option>
+          <option>دوشنبه – عصر</option>
+          <option>چهارشنبه – صبح</option>
+        </select>
+        <input type="tel" placeholder="شماره تماس" required aria-label="شماره تماس" style="margin-bottom:7px;height:31px">
+        <button class="btn luxury-button atelier-submit" type="submit">ثبت درخواست</button>
+      </form>
+    </section>
+
+    <section class="section" id="journal">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">مجله ملورا</div>
+          <h2>راهنمای خرید جواهر</h2>
+        </div>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card"><img src="melora-jewelry-sheet.jpg" alt="" loading="lazy"><div class="journal-copy"><h3>راهنمای انتخاب حلقه نامزدی</h3><p>از تراش و وزن الماس تا انتخاب ساده یا نگین‌دار؛ هر آنچه باید بدانید.</p><button>ادامه مطلب ←</button></div></article>
+        <article class="journal-card"><img src="craft-diamond.jpg" alt="الماس" loading="lazy" style="object-position:center 42%"><div class="journal-copy"><h3>۴C الماس یعنی چه؟</h3><p>رنگ، وضوح، تراش و قیراط؛ چهار معیار اصلی ارزش‌گذاری الماس.</p><button>ادامه مطلب ←</button></div></article>
+        <article class="journal-card"><img src="melora-artisan.jpg" alt="" loading="lazy"><div class="journal-copy"><h3>نگهداری از جواهرات طلا</h3><p>چند نکته ساده برای حفظ درخشش جواهرات شما در سال‌های طولانی.</p><button>ادامه مطلب ←</button></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <div class="brand"><span class="brand-name">Melora</span><span class="brand-tag">جواهرات و طلای ظریف</span></div>
+        <p>درخششی که روایت شماست. طراحی و ساخت جواهرات طلا و الماس با اصالت و ظرافت.</p>
+      </div>
+      <div>
+        <h3>خرید</h3>
+        <div class="footer-links"><a href="#collections">انگشتر</a><a href="#collections">گردنبند</a><a href="#collections">گوشواره</a><a href="#collections">دستبند</a></div>
+      </div>
+      <div>
+        <h3>ملورا</h3>
+        <div class="footer-links"><a href="#craft">هنر ساخت</a><a href="#why">چرا ملورا</a><a href="#journal">مجله</a><a href="#appointment">رزرو مشاوره</a></div>
+      </div>
+      <div>
+        <h3>خبرنامه</h3>
+        <p>از تازه‌ترین مجموعه‌ها و پیشنهادهای ویژه باخبر شوید.</p>
+        <form class="newsletter" id="newsletter"><input type="email" placeholder="ایمیل شما" required aria-label="ایمیل"><button class="btn btn-sm luxury-button">عضویت</button></form>
+      </div>
+    </div>
+    <div class="mega" data-word="Melora" aria-hidden="true">Melora</div>
+    <div class="footer-bottom"><span>© ۱۴۰۵ ملورا. تمامی حقوق محفوظ است.</span><span>تهران · <bdi>۰۲۱-۰۰۰۰۰۰۰۰</bdi></span></div>
+  </footer>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer right" id="bagDrawer" aria-label="سبد خرید">
+  <div class="drawer-head"><h2 style="font-size:20px">سبد خرید</h2><button class="icon-btn" data-close aria-label="بستن"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <div class="drawer-body" id="bagBody"></div>
+  <div class="bag-total"><span>مجموع</span><strong id="bagTotal">۰</strong></div>
+  <button class="btn luxury-button" style="width:100%;margin-top:15px" id="checkout">ادامه و پرداخت</button>
+</aside>
+
+<aside class="drawer right" id="menuDrawer" aria-label="منو">
+  <div class="drawer-head"><span class="brand-name" style="font-family:Georgia,serif;font-size:26px">Melora</span><button class="icon-btn" data-close aria-label="بستن"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <nav class="mobile-links">
+    <a href="#top">خانه</a><a href="#collections">مجموعه‌ها</a><a href="#products">پرفروش‌ها</a><a href="#craft">هنر ساخت</a><a href="#why">چرا ملورا</a><a href="#appointment">رزرو مشاوره</a><a href="#journal">مجله</a>
+  </nav>
+</aside>
+
+<aside class="drawer right" id="searchDrawer" aria-label="جستجو">
+  <div class="drawer-head"><h2 style="font-size:20px">جستجو</h2><button class="icon-btn" data-close aria-label="بستن"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <input id="searchInput" type="search" placeholder="مثلاً انگشتر، زمرد…" aria-label="جستجو">
+  <div class="result-list" id="searchResults"></div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const PRODUCTS = [
+  {id:0,name:'انگشتر سولیتر کلاسیک',cat:'ring',price:42800000,img:'melora-jewel-0.jpg'},
+  {id:1,name:'گردنبند الماس تک‌نگین',cat:'necklace',price:31500000,img:'melora-jewel-1.jpg'},
+  {id:2,name:'گوشواره آویز قطره‌ای',cat:'earring',price:36200000,img:'melora-jewel-2.jpg'},
+  {id:3,name:'دستبند ردیف الماس',cat:'bracelet',price:64000000,img:'melora-jewel-3.jpg'},
+  {id:4,name:'ست حلقه نامزدی دولایه',cat:'ring',price:56900000,img:'melora-jewel-4.jpg'},
+  {id:5,name:'انگشتر سیگنت مات',cat:'ring',price:18400000,img:'melora-jewel-5.jpg'},
+  {id:6,name:'گردنبند زمرد',cat:'necklace',price:38900000,img:'melora-jewel-6.jpg'},
+  {id:7,name:'گوشواره حلقه‌ای نگین‌دار',cat:'earring',price:22700000,img:'melora-jewel-7.jpg'}
+];
+const CATS = {ring:'انگشتر و حلقه',necklace:'گردنبند',earring:'گوشواره',bracelet:'دستبند'};
+const fa = n => Number(n).toLocaleString('fa-IR');
+const money = n => fa(n)+' تومان';
+const $ = s => document.querySelector(s);
+const cart = {}, favs = new Set();
+let filter = null;
+
+const star = '<svg class="ic"><use href="#i-star"/></svg>';
+function renderProducts(){
+  const list = filter ? PRODUCTS.filter(p=>p.cat===filter) : PRODUCTS;
+  $('#productsTitle').textContent = filter ? CATS[filter] : 'پرفروش‌ترین‌ها';
+  $('#productGrid').innerHTML = list.map(p=>`
+    <article class="product">
+      <div class="product-photo">
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+        <button class="favorite ${favs.has(p.id)?'active':''}" data-fav="${p.id}" aria-label="علاقه‌مندی"><svg class="ic"><use href="#i-heart"/></svg></button>
+      </div>
+      <div class="product-copy">
+        <h3>${p.name}</h3>
+        <div class="stars">${star.repeat(5)}</div>
+        <div class="price">${money(p.price)}</div>
+        <div class="product-actions">
+          <button class="btn btn-sm luxury-button" data-add="${p.id}">افزودن به سبد</button>
+        </div>
+      </div>
+    </article>`).join('');
+}
+function renderBag(){
+  const items = Object.entries(cart).filter(([,q])=>q>0);
+  const count = items.reduce((s,[,q])=>s+q,0);
+  const total = items.reduce((s,[id,q])=>s+PRODUCTS[id].price*q,0);
+  $('#bagCount').textContent = fa(count);
+  $('#bagCount').style.display = count ? '' : 'none';
+  $('#bagTotal').textContent = money(total);
+  $('#bagBody').innerHTML = items.length ? items.map(([id,q])=>{const p=PRODUCTS[id];return `
+    <div class="bag-line">
+      <img src="${p.img}" alt="">
+      <div><h3>${p.name}</h3><div class="price">${money(p.price)}</div></div>
+      <div class="bag-controls"><button data-dec="${id}" aria-label="کم">−</button><span>${fa(q)}</span><button data-inc="${id}" aria-label="زیاد">+</button></div>
+    </div>`}).join('') : '<p class="empty">سبد خرید شما خالی است.</p>';
+}
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2200)}
+function openDrawer(id){closeDrawers();$(id).classList.add('open');$('#overlay').classList.add('open')}
+function closeDrawers(){document.querySelectorAll('.drawer').forEach(d=>d.classList.remove('open'));$('#overlay').classList.remove('open')}
+
+document.addEventListener('click',e=>{
+  const t = e.target.closest('button,a'); if(!t) return;
+  if(t.dataset.add!==undefined){const id=t.dataset.add;cart[id]=(cart[id]||0)+1;renderBag();toast('به سبد خرید اضافه شد');}
+  else if(t.dataset.inc!==undefined){cart[t.dataset.inc]++;renderBag()}
+  else if(t.dataset.dec!==undefined){cart[t.dataset.dec]--;renderBag()}
+  else if(t.dataset.fav!==undefined){const id=+t.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);t.classList.toggle('active')}
+  else if(t.dataset.cat){filter=t.dataset.cat;renderProducts();$('#products').scrollIntoView({behavior:'smooth'})}
+  else if(t.id==='showAll'){filter=null;renderProducts()}
+  else if(t.id==='bagBtn')openDrawer('#bagDrawer');
+  else if(t.id==='menuBtn')openDrawer('#menuDrawer');
+  else if(t.id==='searchBtn'){openDrawer('#searchDrawer');setTimeout(()=>$('#searchInput').focus(),300)}
+  else if(t.hasAttribute('data-close'))closeDrawers();
+  else if(t.closest('.mobile-links'))closeDrawers();
+  else if(t.id==='checkout')toast('این یک نمونه نمایشی است؛ پرداخت فعال نیست');
+  else if(t.closest('.journal-copy'))toast('این مقاله به‌زودی منتشر می‌شود');
+});
+$('#overlay').addEventListener('click',closeDrawers);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawers()});
+$('#searchInput').addEventListener('input',e=>{
+  const q=e.target.value.trim();
+  const r=q?PRODUCTS.filter(p=>p.name.includes(q)||CATS[p.cat].includes(q)):[];
+  $('#searchResults').innerHTML=r.length?r.map(p=>`<button class="btn delicate-button" data-add="${p.id}"><img src="${p.img}" alt=""><span>${p.name}<br><small>${money(p.price)}</small></span></button>`).join(''):(q?'<p class="empty">نتیجه‌ای یافت نشد.</p>':'');
+});
+$('#appointmentForm').addEventListener('submit',e=>{e.preventDefault();e.target.reset();toast('درخواست شما ثبت شد؛ به‌زودی تماس می‌گیریم')});
+$('#newsletter').addEventListener('submit',e=>{e.preventDefault();e.target.reset();toast('عضویت شما انجام شد')});
+renderProducts();renderBag();
+/* ---- Scroll-scrubbed 3D hero ---- */
+(function(){
+  const FRAMES=156, wrap=document.getElementById('scrollHero'), cv=document.getElementById('shCanvas'),
+        scene=document.getElementById('shScene'), copy=document.getElementById('shCopy'),
+        hint=document.getElementById('shHint'),
+        bar=document.getElementById('shBar'), loading=document.getElementById('shLoading');
+  const ctx=cv.getContext('2d'), imgs=new Array(FRAMES), reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W=0,H=0,target=0,cur=0,last=performance.now(),loaded=0;
+  const src=i=>'frames/f'+String(i+1).padStart(3,'0')+'.webp';
+  const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), ease=t=>t*t*(3-2*t);
+
+  function resize(){
+    const r=cv.getBoundingClientRect(), dpr=Math.min(devicePixelRatio||1,2);
+    W=cv.width=Math.round(r.width*dpr); H=cv.height=Math.round(r.height*dpr); draw(cur);
+  }
+  const mob=matchMedia('(max-width:760px),(max-aspect-ratio:1/1)'), KEY=[[0,.42],[.25,.52],[.5,.52],[.75,.7],[1,.76]];
+  let curP=0;
+  function focal(p){ for(let i=1;i<KEY.length;i++){ if(p<=KEY[i][0]){ const a=KEY[i-1],b=KEY[i],t=(p-a[0])/(b[0]-a[0]); return a[1]+(b[1]-a[1])*t*t*(3-2*t);} } return KEY[KEY.length-1][1]; }
+  function put(img,alpha){
+    if(!img) return;
+    const iw=img.naturalWidth||img.width, ih=img.naturalHeight||img.height;
+    const k=Math.max(W/iw,H/ih), dw=iw*k, dh=ih*k;
+    let ox,oy;
+    if(mob.matches){ /* portrait: pan across the 16:9 frame so the jewellery stays in view */
+      ox = dw>W ? (W/2-focal(curP)*dw) : (W-dw)/2; ox=Math.min(0,Math.max(W-dw,ox)); oy=(H-dh)/2;
+    } else { ox=(W-dw)*0.5; oy=(H-dh)*0.92; }
+    ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.globalAlpha=alpha;
+    ctx.drawImage(img,ox,oy,dw,dh);
+  }
+  function nearest(i){ for(let d=0;d<FRAMES;d++){ if(imgs[i-d]) return imgs[i-d]; if(imgs[i+d]) return imgs[i+d]; } }
+  const PEAK_P=0.55, PEAK_F=0.66, trip=p=>p<PEAK_P?p/PEAK_P:1-(p-PEAK_P)/(1-PEAK_P);
+  function draw(p){
+    if(!W) return;
+    const u=trip(p); curP=u;   /* scroll goes in to the close-up, then back out to the opening frame */
+    const v=(0.45*u+0.55*ease(u))*PEAK_F, f=v*(FRAMES-1), i=Math.floor(f), t=f-i;
+    const a=nearest(i), b=nearest(Math.min(i+1,FRAMES-1));
+    ctx.globalAlpha=1; ctx.clearRect(0,0,W,H);
+    put(a,1); if(t>0.001&&b&&b!==a) put(b,t);   /* cross-blend between frames = no stutter */
+    ctx.globalAlpha=1;
+  }
+  function progress(){
+    const r=wrap.getBoundingClientRect(), total=wrap.offsetHeight-innerHeight*0.9;
+    return clamp(-r.top/Math.max(total,1),0,1);
+  }
+  function apply(p){
+    const e=ease(trip(p));
+    if(!reduce){
+      const m=mob.matches?.55:1, rx=(2.2-4.4*e)*m, ry=(-4.5+9*e)*m, sc=1.045, tz=70*e*m;
+      scene.style.transform='translate3d(0,'+(mob.matches?0:-3*trip(p))+'%,'+tz+'px) rotateX('+rx+'deg) rotateY('+ry+'deg) scale('+sc+')';
+      const cp=clamp(p/0.22,0,1), ep=clamp((p-0.8)/0.18,0,1), q=cp*(1-ep);   /* intro text fades out, then returns at the end */
+      copy.style.opacity=Math.max(1-cp,ep);
+      copy.style.transform='translate3d(0,'+(-40*q)+'px,'+(90*q)+'px) rotateY('+(-10*q)+'deg)';
+      copy.style.pointerEvents=Math.max(1-cp,ep)>0.5?'auto':'none';
+    }
+    const mid=document.getElementById('shMid');
+    if(mid){ const a=clamp((p-.14)/.08,0,1)*(1-clamp((p-.46)/.08,0,1)), b=clamp((p-.56)/.08,0,1)*(1-clamp((p-.78)/.08,0,1));
+      mid.children[0].style.opacity=a; mid.children[0].style.transform='translateY('+(14*(1-a))+'px)';
+      mid.children[1].style.opacity=b; mid.children[1].style.transform='translateY('+(14*(1-b))+'px)'; }
+    hint.style.opacity=1-clamp(p/0.05,0,1);
+    bar.style.transform='scaleX('+p+')';
+  }
+  function tick(now){
+    const dt=Math.min(now-last,64); last=now;
+    target=progress();
+    const k=1-Math.pow(0.006,dt/1000);          /* frame-rate independent easing */
+    cur+= (target-cur)*k;
+    if(Math.abs(target-cur)<0.00005) cur=target;
+    draw(cur); apply(cur);
+    requestAnimationFrame(tick);
+  }
+  /* load: first frame immediately, then the rest in order */
+  function load(i){
+    return new Promise(res=>{
+      const im=new Image(); im.decoding='async';
+      im.onload=()=>{ (im.decode?im.decode():Promise.resolve()).catch(()=>{}).then(()=>{imgs[i]=im;loaded++;res();}); };
+      im.onerror=res; im.src=src(i);
+    });
+  }
+  load(0).then(()=>{ resize(); loading.style.display='none'; });
+  (async()=>{ const seen=new Set([0]), order=[];
+    for(const st of [16,8,4,2,1]) for(let i=0;i<FRAMES;i+=st) if(!seen.has(i)){seen.add(i);order.push(i);}
+    if(!seen.has(FRAMES-1)) order.unshift(FRAMES-1);
+    for(let n=0;n<order.length;n+=6){ await Promise.all(order.slice(n,n+6).map(load)); } })();
+  addEventListener('resize',resize); mob.addEventListener&&mob.addEventListener('change',resize);
+  if(reduce){ copy.style.opacity=1; }
+  requestAnimationFrame(t=>{last=t;tick(t)});
+})();
+
+</script>
+<script src="fx.js"></script>
+</body>
+</html>
+
+</body></html>
